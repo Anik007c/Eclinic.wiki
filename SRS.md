@@ -10,10 +10,10 @@ When writing this document it was inherited that all requirements have the diffe
 
 **1.3 Intended Users and Reading Suggestions**
 
-- **Developers:**in order to be sure they are developing the right project that fulfills requirements provided in this document.
-- **Testers:**in order to have an exact list of the features and functions that has to respond according to requirements and provided diagrams.
-- **Users:**in order to get familiar with the idea of the project and suggest other features that would make it even more functional.
-- **Documentation writers:**to know what features and in what way they have to explain. What security technologies are required, how the system will response in each user’s action etc.
+- **Developers:** in order to be sure they are developing the right project that fulfills requirements provided in this document.
+- **Testers:** in order to have an exact list of the features and functions that has to respond according to requirements and provided diagrams.
+- **Users:** in order to get familiar with the idea of the project and suggest other features that would make it even more functional.
+- **Documentation writers:** to know what features and in what way they have to explain. What security technologies are required, how the system will response in each user’s action etc.
 - **Admin, Receptionist, Doctors and patients:** in order to know exactly what they have to expect from the system, right inputs and outputs and response in error situations.
 
 **1.4 Project Scope**
@@ -68,9 +68,9 @@ The admin,doctors, receptionists and patients will be the main users. The system
 
 **Receptionists:** in order to add or delete the details of the patients come for the treatment and accordingly provides identity to them.
 
-**Doctors:**Doctor should fairly know about the usage of the system. Doctors are able to see the respective appointments taken. And also can view patient’s details and records.
+**Doctors:** Doctor should fairly know about the usage of the system. Doctors are able to see the respective appointments taken. And also can view patient’s details and records.
 
-**Casual users:**Anyone can view the information of the polyclinic.Patients can view their own records and doctors details and timings. And also can take appointment online.
+**Casual users:** Anyone can view the information of the polyclinic.Patients can view their own records and doctors details and timings. And also can take appointment online.
 
 **2.4 Operating Environment**
 
