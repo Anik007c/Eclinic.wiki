@@ -7,9 +7,11 @@ Start Time: 10.30pm
 End Time: 12.15am
 
 Decisions
+
 •Multiple programming languages are selected for this project. They are: HTML, CSS ,PHP, JS, MYSQL and UML.
 
 Actions
+
 •Research about three coding standards for each of the languages used in the project.
 
 •Come up with at least one documentation tool (two if possible).
