@@ -16,7 +16,7 @@ Actions
 
 •Come up with at least one documentation tool (two if possible).
 
-Action	Allocated              Team Member(s)	        Deadline
-Research Coding Standards	MHA, AH, SAM, NS	19/11/2021
-Documentation Tool	          NS	                19/11/2021
+Action	Allocated                      Team Member(s)	             Deadline
+Research Coding Standards	       MHA, AH, SAM, NS	             19/11/2021
+Documentation Tool	                NS	                     19/11/2021
 
