@@ -1,5 +1,5 @@
 
-Date/Location: 05-Nov-2021, Slack.
+Date/Location: 10-Nov-2021, Slack.
 
 Attendees: Mehidi Hasan Anik(MHA), Azmain Haque(AH), Shefat Ara Moon(SAM), Nujhat Shaiara(NS). 
 
