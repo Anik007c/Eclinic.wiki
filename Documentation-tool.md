@@ -1,2 +1,3 @@
 # Documentation Tool: phpDocumentor
-Installation****
+Installation*
+
