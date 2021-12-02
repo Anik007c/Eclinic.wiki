@@ -1,10 +1,28 @@
 # Documentation Tool: phpDocumentor
 ****Installation****
-*System Requirements*
-phpDocumentor has several dependencies on other software packages. Please make sure that you have these available before installing phpDocumentor.
+
+****System Requirements****
+
+phpDocumentor has several dependencies on other software packages. Before installing phpDocumentor We must have one software.
 
 * PHP 7.2.5 or higher
-* Graphviz (optional)
-* PlantUML_ (optional)
+****Installing phpDocumentor****
+
+****Using phive****
+
+If [phive](https://phar.io/) is globally installed, run the following command:
+
+$ phive install phpDocumentor
+
+Once you run the command, phpDocumentor will be installed and it can be executed directly.
+
+**Configuration with source code**
+
+phpDocumentor works perfectly fine without a configuration file; but by using it you can make generating your documentation easier.
+
+phpDocumentor uses an XML-based configuration file with quite a few options; in this document we will go into a few common uses and how to set this up.
+
+![Source code](C:\Users\User\Desktop)
+
 
 
