@@ -1,1 +1,1 @@
-Welcome to the Eclinic wiki!
+**Welcome to the Eclinic wiki!**
