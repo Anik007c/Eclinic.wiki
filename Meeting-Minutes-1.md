@@ -30,13 +30,13 @@ Actions:
 
 
 
-Action	Allocated Team Member(s)	Deadline
+Action	Allocated                   Team Member(s)                  	Deadline
 
 
-Research Coding Standards	MHA, AH, SAM, NS 	19/11/2021
+Research Coding Standards	    MHA, AH, SAM, NS 	                19/11/2021
 
 
-Documentation Tool	MHA, AH, SAM, NS 	19/11/2021
+Documentation Tool	            MHA, AH, SAM, NS 	                19/11/2021
 
 
 
