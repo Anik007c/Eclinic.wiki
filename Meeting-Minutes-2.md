@@ -1,19 +1,29 @@
-Date/Location: 25-Nov-2021, Slack and Google Meet.
+Date/Location:
+============
 
-Attendees: Mehidi Hasan Anik(MHA), Azmain Haque(AH), Shefat Ara Moon(SAM), Nujhat Shaiara(NS).
+25-Nov-2021, Slack and Google Meet.
+
+Attendees:
+============
+
+Mehidi Hasan Anik(MHA), Azmain Haque(AH), Shefat Ara Moon(SAM), Nujhat Shaiara(NS).
 
 
 Start Time: 09.00 pm
 
 End Time: 10.40 pm
 
-Decisions
+Decisions:
+==============
 
 •PHP, HTML and CSS standard format will be used as Coding standard for the project(sample formats are uploaded in GitHub wiki)
 
+
 •Documentation tool "Doxygen" is selected for the project.
 
-Actions
+
+Actions:
+=======
 
 •Complete Use case diagram.
 	
