@@ -18,3 +18,10 @@
 ![screencapture-localhost-eclinic-ecadmin-admin-2022-01-02-22_27_49](https://user-images.githubusercontent.com/94639003/147883462-9a5e7369-c41b-449e-8683-c5ea868d6eb6.png)
 
 ![admin login](https://user-images.githubusercontent.com/94639003/144096772-f06c0fab-25ce-4205-a88f-3fcc5e31f924.jpg)
+
+** Dashboard:**
+![screencapture-localhost-eclinic-ecadmin-doctor-dashboard-php-2022-01-02-22_38_25](https://user-images.githubusercontent.com/94639003/147883762-2bbd42a4-e118-42c4-9bc0-c4f3fbeb05da.png)
+
+![screencapture-localhost-eclinic-ecadmin-admin-dashboard-php-2022-01-02-22_37_45](https://user-images.githubusercontent.com/94639003/147883769-e2122ac3-4f32-4ad7-912f-6541c247aad8.png)
+
+![screencapture-localhost-eclinic-ecadmin-dashboard-php-2022-01-02-22_36_57](https://user-images.githubusercontent.com/94639003/147883774-02a8326e-9b2d-40a4-b0ff-c5153f17d0b6.png)
