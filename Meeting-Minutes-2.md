@@ -25,10 +25,22 @@ Decisions:
 Actions:
 =======
 
-•Complete Use case diagram.
-	
-•Complete Use case details.
-	
-•Complete UI drafts for each features.
-	
-•Complete Database schema.
+Action	 ---                                          Allocated team member(s)         ---	   Deadline
+
+
+Use case diagram ---	                                MHA, SAM, SN	               ----        14/12/2021
+
+Use case details ---   	                                AH, MHA	                       ----        14/12/2021
+        
+Database schema	 ----                                   MHA,AH,SAM,SN	                 ---         14/12/2021
+
+Create a draft UI design for "Homepage"	   ---           AH	                       ---         14/12/2021
+
+Create a draft UI design for "Category Item list" ---	 MHA	                       ----        14/12/2021
+
+Create a draft UI design for "Check Out"	  ---    SAM,SN	                       ----        14/12/2021
+
+Create a draft UI design for "Sign Up"	          ---    SN	                       ---         14/12/2021
+
+Create a draft UI design for "Log In"	          ---    SAM	                       ---         14/12/2021
+
